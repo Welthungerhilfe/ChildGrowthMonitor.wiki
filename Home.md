@@ -6,7 +6,7 @@ Our values of privacy, collaboration, transparency and accountability help us to
 
 ## Strategy
 
-We provide a mobile app that improves and standardizes the diagnosis of malnutrition by measuring height, weight and mid-upper-arm-circumference (MUAC) of children automatically in seconds. This way we bring down the cost of treatment of malnutrition as well as number of children left behind because of lacking diagnosis.
+We provide a mobile app that improves and standardizes the diagnosis of malnutrition by measuring height, weight and mid-upper-arm-circumference (MUAC) of children automatically in seconds. This way we bring down the cost of treatment of malnutrition as well as number of children left behind because of lacking diagnosis. We do this through the following strategy.
 
 1. Continuously deliver a product that is useful to health workers and decision makers working on zero hunger.
 2. Make it sustainable and scaleable through a free software, non-profit social business model.
