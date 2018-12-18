@@ -6,9 +6,11 @@ Our values of privacy, collaboration, transparency and accountability help us to
 
 ## Strategy
 
-1. Continuously deliver a product that is useful to health workers and decision makers
-2. Make it sustainable through a non-profit social business model
-3. Have measurable positive impact on a global scale
+We provide a mobile app that improves and standardizes the diagnosis of malnutrition by measuring height, weight and mid-upper-arm-circumference (MUAC) of children automatically in seconds. This way we bring down the cost of treatment of malnutrition as well as number of children left behind because of lacking diagnosis.
+
+1. Continuously deliver a product that is useful to health workers and decision makers working on zero hunger.
+2. Make it sustainable and scaleable through a free software, non-profit social business model.
+3. Have measurable positive impact on children on a global scale.
 
 ## Milestones
 
@@ -20,7 +22,6 @@ Pilot Project ✔ | 12/2018 | Proof of Concept for the Child Growth Monitor
 Alpha           | 12/2019 | Sustainable, measurable positive impact for malnourished children
 Beta            | 06/2020 | Improved impact and prepared for scaling up
 MVP             | 12/2020 | General public availability of our tools and product
-
 
 ### Alpha
 
