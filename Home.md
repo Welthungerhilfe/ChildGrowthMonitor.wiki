@@ -47,7 +47,7 @@ Objective 2: Give better feedback to the users of the app as measured by:
 2.
 3.
 
-Objective 3: Give visibility to the available data through a dashboard.
+Objective 3: Enable more collaborators to contribute
 
 1.
 2.
