@@ -36,10 +36,10 @@ We decided to set Objectives and Key Results (OKRs) for the next two months to s
 
 By 28th of February 2019 we will:
 
-Objective 1: Have a secure runway for 2019 as measured by:
+Objective 1: Build a sustainable business as measured by:
 
 1.
-2.
+2. 
 3.
 
 Objective 2: Give better feedback to the users of the app as measured by:
