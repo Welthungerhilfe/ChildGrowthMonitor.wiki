@@ -36,26 +36,28 @@ We decided to set Objectives and Key Results (OKRs) for the next two months to s
 
 By 28th of February 2019 we will:
 
-Objective 1: Build a sustainable business as measured by:
+## Objective 1: Build a sustainable business as measured by:
 
 1.
 2. 
 3.
 
-Objective 2: Give better feedback to the users of the app as measured by:
+## Objective 2: Give better feedback to the users of the app as measured by:
 
 1.
 2.
 3.
 
-Objective 3-2019 - *Onboarding process*: Enable more collaborators to contribute.
+# By end of April 2019.
+
+## Objective 3-2019 - *Onboarding process*: Enable more collaborators to contribute.
 
 KR 1. Weekly collaborator meetings. 90% of all weeks from February to April.
 KR 2. Talk to 5 collaborators.
 KR 3. Have 2 collaborators write OKRs.
 KR 4. Have a style-guide, naming conventions and a up-to-date README.
 
-Objective 4-2019 - *Comparing measurement algorithms*: Apply different algorithms to live-data and compare the results.
+## Objective 4-2019 - *Comparing measurement algorithms*: Apply different algorithms to live-data and compare the results.
 
 KR 1. Server up and running that processes manual measurements from database and/or app.
 KR 2. We compare at least 5 different algorithms
