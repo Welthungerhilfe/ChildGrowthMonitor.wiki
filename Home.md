@@ -48,8 +48,15 @@ Objective 2: Give better feedback to the users of the app as measured by:
 2.
 3.
 
-Objective 3: Enable more collaborators to contribute
+Objective 3-2019 - *Onboarding process*: Enable more collaborators to contribute.
 
-1.
-2.
-3.
+KR 1. Weekly collaborator meetings. 90% of all weeks from February to April.
+KR 2. Talk to 5 collaborators.
+KR 3. Have 2 collaborators write OKRs.
+KR 4. Have a style-guide, naming conventions and a up-to-date README.
+
+Objective 4-2019 - *Comparing measurement algorithms*: Apply different algorithms to live-data and compare the results.
+
+KR 1. Server up and running that processes manual measurements from database and/or app.
+KR 2. We compare at least 5 different algorithms
+KR 3. We have used the comparison on 1000 manual measurements over three months and persisted the results. 
