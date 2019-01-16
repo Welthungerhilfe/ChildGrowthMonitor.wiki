@@ -8,7 +8,7 @@ Our values of privacy, collaboration, transparency and accountability help us to
 
 We provide a mobile app that improves and standardizes the diagnosis of malnutrition by measuring height, weight and mid-upper-arm-circumference (MUAC) of children automatically in seconds. This way we bring down the cost of treatment of malnutrition as well as number of children left behind because of lacking diagnosis. We do this through the following strategy.
 
-1. Continuously deliver a product that is useful to health workers and decision makers working on zero hunger.
+1. Continuously deliver a product that is useful to health workers and decision makers working on [zero hunger](https://www.un.org/sustainabledevelopment/wp-content/uploads/2018/09/Goal-2.pdf).
 2. Make it sustainable and scaleable through a free software, non-profit social business model.
 3. Have measurable positive impact on children on a global scale.
 
@@ -27,8 +27,8 @@ MVP             | 12/2020 | General public availability of our tools and product
 
 2019 our objective is to provide sustainable and measurable positive impact for malnourished children, as measured by:
 
-- 10.000 children diagnosed with SAM/MAM that would not have been without the app
-- We save health workers a know amount of time by making manual height measurement obsolete for one third of children in Q4 2019
+- 10,000 children diagnosed with SAM/MAM that would not have been without the app
+- We save health workers a known amount of time by making manual height measurement obsolete for one third of children in Q4 2019
 - By end of 2019 we have secured our runway for 2020
 - We have a proven business model that has the potential to finance our operations
 
