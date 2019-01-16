@@ -54,13 +54,13 @@ We decided to set Objectives and Key Results (OKRs) for the next two months to s
 
 ### Objective 3-2019 - *Onboarding process*: Enable more collaborators to contribute.
 
-KR 1. Weekly collaborator meetings. 90% of all weeks from February to April.
-KR 2. Talk to 5 collaborators.
-KR 3. Have 2 collaborators write OKRs.
-KR 4. Have a style-guide, naming conventions and a up-to-date README.
+1. Weekly collaborator meetings. 90% of all weeks from February to April.
+2. Talk to 5 collaborators.
+3. Have 2 collaborators write OKRs.
+4. Have a style-guide, naming conventions and a up-to-date README.
 
 ### Objective 4-2019 - *Comparing measurement algorithms*: Apply different algorithms to live-data and compare the results.
 
-KR 1. Server up and running that processes manual measurements from database and/or app.
-KR 2. We compare at least 5 different algorithms
-KR 3. We have used the comparison on 1000 manual measurements over three months and persisted the results. 
+1. Server up and running that processes manual measurements from database and/or app.
+2. We compare at least 5 different algorithms
+3. We have used the comparison on 1000 manual measurements over three months and persisted the results. 
